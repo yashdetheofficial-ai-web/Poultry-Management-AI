@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+requests
+beautifulsoup4
+supabase
+google-genai
+reportlab
+openpyxl
+matplotlib
+python-dotenv
+pydantic-settings
+razorpay
